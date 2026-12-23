@@ -2,12 +2,220 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnPower | Technology & Skill Development</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #172554;
+    line-height: 1.6;
+}
+
+header {
+    background: #101d39;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101d39, #1e40af);
+    color: white;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 650px;
+    margin: auto auto 30px;
+    color: #dbeafe;
+}
+
+.btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #2563eb;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.intro {
+    max-width: 700px;
+    margin: auto;
+    color: #64748b;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.card h3 {
+    margin: 12px 0;
+    color: #1d4ed8;
+}
+
+.icon {
+    font-size: 38px;
+}
+
+.about {
+    background: #eaf2ff;
+}
+
+footer {
+    background: #101d39;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: #cbd5e1;
+}
+</style>
 </head>
+
 <body>
-    <h1>Welcome to My Website!</h1>
-    <p>My website is successfully created.</p>
+
+<header>
+    <div class="logo">⚡ LearnPower</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Learn Today. Build Tomorrow.</h1>
+    <p>
+        Empowering the next generation with technology,
+        practical knowledge and future-ready skills.
+    </p>
+    <a href="#skills" class="btn">Explore Skills</a>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Explore What You Can Learn</h2>
+    <p class="intro">
+        Discover new technologies and develop skills
+        that help you grow personally and professionally.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS, JavaScript and modern web technologies.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>Explore AI concepts and understand emerging technologies.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Data Skills</h3>
+            <p>Develop analytical thinking and data handling skills.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Digital Skills</h3>
+            <p>Build practical digital and professional skills.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About LearnPower</h2>
+    <p class="intro">
+        LearnPower is a technology and skill development
+        initiative focused on helping learners explore
+        technology, gain practical knowledge and prepare
+        for tomorrow's opportunities.
+    </p>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Start Your Learning Journey</h2>
+    <p class="intro">
+        Take the first step towards learning new skills
+        and exploring the world of technology.
+    </p>
+    <br>
+    <a href="#skills" class="btn">Start Exploring</a>
+</section>
+
+<footer>
+    <p>© 2026 LearnPower. All Rights Reserved.</p>
+    <p>Learn • Develop • Grow</p>
+</footer>
+
 </body>
 </html>
